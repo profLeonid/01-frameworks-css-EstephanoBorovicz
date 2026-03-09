@@ -1,0 +1,4 @@
+@use "pico";
+body{
+    background-color: red;
+}
